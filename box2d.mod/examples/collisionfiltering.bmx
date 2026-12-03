@@ -1,9 +1,9 @@
 SuperStrict
 
-Framework Physics.Box2d
-Import SDL.SDLRenderMax2D
+Framework Max2D.SDL3RenderMax2D
+Import Physics.Box2D
 
-Import "test.bmx"
+Include "test.bmx"
 
 
 Graphics 800,600, 0
@@ -20,8 +20,8 @@ Type CollisionFiltering Extends Test
 	' The 3 small ones always collide.
 	' The 3 large ones never collide.
 	' The boxes don't collide with triangles (except if both are small).
-	Const k_smallGroup:Short = 1
-	Const k_largeGroup:Short = -1
+	Const k_smallGroup:Int = 1
+	Const k_largeGroup:Int = -1
 	
 	Const k_defaultCategory:Short = $0001:Short
 	Const k_triangleCategory:Short = $0002:Short

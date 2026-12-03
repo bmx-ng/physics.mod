@@ -1,10 +1,6 @@
 '
-' Part of the examples framework... imported by test.bmx
+' Shared debug renderer, included by test.bmx.
 '
-SuperStrict
-
-Import SDL.SDLRenderMax2D
-
 Global xScale:Float = 8
 Global yScale:Float = 8
 Global detailFont:TImageFont
@@ -63,7 +59,7 @@ Type debugDraw Extends b2DebugDraw
 		SetAlpha 1
 		SetColor(color.red / 2, color.green / 2, color.blue / 2)
 
-		DrawOval (center.x - radius) * xScale, (center.y - radius) * (-yScale), (radius * 2) * xScale, (radius * 2) * (-yScale)
+		DrawOval (center.x - radius) * xScale, -(center.y + radius) * yScale, (radius * 2) * xScale, (radius * 2) * yScale
 		
 '		SetAlpha 1
 '		SetColor(color.red / 2, color.green / 2, color.blue / 2)

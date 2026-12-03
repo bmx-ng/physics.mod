@@ -1,9 +1,9 @@
 SuperStrict
 
-Framework Physics.Box2d
-Import SDL.SDLRenderMax2D
+Framework Max2D.SDL3RenderMax2D
+Import Physics.Box2D
 
-Import "test.bmx"
+Include "test.bmx"
 
 
 Graphics 800,600, 0
@@ -35,7 +35,7 @@ Type Raycast Extends Test
 		bd.SetPositionXY(0.0, 1.0)
 		laserBody = m_world.CreateBody(bd)
 		
-		b2PolygonDef sd
+		sd = New b2PolygonDef
 		sd.SetAsBox(5.0, 1.0)
 		sd.SetDensity(4.0)
 		laserBody.CreateShape(sd)
