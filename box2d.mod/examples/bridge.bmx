@@ -1,9 +1,9 @@
 SuperStrict
 
-Framework Physics.Box2d
-Import SDL.SDLRenderMax2D
+Framework Max2D.SDL3RenderMax2D
+Import Physics.Box2D
 
-Import "test.bmx"
+Include "test.bmx"
 
 
 Graphics 800,600, 0

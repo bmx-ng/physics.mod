@@ -1,10 +1,12 @@
 '
-' Part of the examples framework... imported by the examples.
+' Shared test harness, included by each graphical example.
 '
-SuperStrict
-
 Import BRL.FreeTypeFont
-Import "render.bmx"
+Import BRL.RamStream
+
+Incbin "04B_03__.ttf"
+
+Include "render.bmx"
 
 Global viewZoom:Float = 1
 Global tx:Int, ty:Int, tw:Int = 800, th:Int = 600
@@ -13,11 +15,11 @@ Global mouseState:Int = False
 
 Function Run(tst:Test, settings:TSettings)
 
-	detailFont = LoadImageFont(CurrentDir() + "/04B_03__.ttf", 8)
+	detailFont = LoadImageFont("incbin::04B_03__.ttf", 8)
 
 	SetOrigin(400,500)
 	
-	While Not KeyDown(KEY_ESCAPE)
+	While Not AppTerminate() And Not KeyDown(KEY_ESCAPE)
 	
 		Cls
 		
